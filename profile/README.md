@@ -1,3 +1,5 @@
+![BANNER PICTURE](../weesk-flag.png)
+
 # Weesk Language
 
 > [!NOTE]
