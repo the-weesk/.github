@@ -1,4 +1,4 @@
-![BANNER PICTURE](../weesk-flag.png)
+<img alt="BANNER PICTURE" src="../weesk-flag.png" width="856">
 
 # Weesk Language
 
