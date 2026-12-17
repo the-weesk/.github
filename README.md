@@ -1,4 +1,0 @@
-# Weesk Language
-
-> [!NOTE]
-> **Weesk** is a high-level, natively compiled programming language featuring static typing and a static garbage collector (compile-time GC). Weesk is a fork of the Skorpion programming language; it retains Skorpion’s syntax and traditions while introducing new features—most notably, true object-oriented programming (OOP).
