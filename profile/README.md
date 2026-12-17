@@ -1,5 +1,5 @@
 <p align=center>
-<img alt="BANNER PICTURE" src="../weesk-flag.png" width="640">
+<img alt="BANNER PICTURE" src="./weesk-flag.png" width="640">
 </p>
 
 # Weesk Language
